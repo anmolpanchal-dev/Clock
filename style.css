@@ -1,0 +1,40 @@
+body {
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  font-family: "Poppins", sans-serif;
+}
+
+.clock-box {
+  background: rgba(255, 255, 255, 0.12);
+  padding: 40px 70px;
+  border-radius: 20px;
+  text-align: center;
+  color: #ffffff;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+  transition: all 0.4s ease;
+}
+
+.clock-box:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.45);
+}
+
+#Greet {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  opacity: 0.9;
+}
+
+#time {
+  margin-top: 20px;
+  font-size: 52px;
+  font-weight: 600;
+  letter-spacing: 6px;
+  color: #e0f7fa;
+}
